@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "[Product] by [Company]",
+  "alternateName": ["[Product]", "[alias]"],
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, macOS, Windows",
+  "description": "[One or two plain sentences.]",
+  "url": "https://example.com",
+  "inLanguage": ["en", "es"],
+  "offers": [
+    { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Pro", "price": "9", "priceCurrency": "USD" }
+  ],
+  "publisher": { "@type": "Organization", "name": "[Company legal name]", "url": "https://example.com" }
+}

@@ -1,0 +1,27 @@
+# [Product] by [Company]
+
+> [Product] by [Company] is [one sentence: what it is, who it's for, what makes it different]. It works on [platforms]. [Free to start / pricing].
+
+[Product] by [Company] (also written "[alias]") is made by [Company legal name]. It is not related to [other well-known things with the same name].
+
+## What it does
+- [Feature 1, in plain words]
+- [Feature 2]
+- [Feature 3]
+
+## Who it's for
+- [Audience 1]
+- [Audience 2]
+
+## Pricing
+- Free: [what's included]
+- [Paid plan]: [price], [what's included]
+
+## Key pages
+- [Home](https://example.com/): [one line]
+- [Pricing](https://example.com/pricing): [one line]
+- [FAQ](https://example.com/faq): [one line]
+
+## Company
+- [Company legal name], founded [year], [location].
+- Contact: [email]

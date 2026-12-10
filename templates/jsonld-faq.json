@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is [Product]?",
+      "acceptedAnswer": { "@type": "Answer", "text": "[Product] by [Company] is [definition in one sentence]." }
+    },
+    {
+      "@type": "Question",
+      "name": "How is [Product] different from [best-known alternative]?",
+      "acceptedAnswer": { "@type": "Answer", "text": "[Two honest sentences.]" }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does [Product] cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "[Free plan] and [paid plan at price]." }
+    }
+  ]
+}
